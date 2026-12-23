@@ -6,7 +6,7 @@
 
 ## 🚀 Sobre mim
 
-Sou um desenvolvedor apaixonado por tecnologia e criação de soluções digitais. Trabalho com desenvolvimento **front-end e back-end**, construindo desde interfaces responsivas até sistemas completos integrados com banco de dados e APIs. Busco sempre escrever código limpo, eficiente e focado na melhor experiência do usuário.
+Desenvolvedor Full-Stack com experiência na criação de aplicações web, landing pages, sites institucionais e e-commerces. Atua com TypeScript, React, Next.js, Astro e Tailwind CSS, além de temas personalizados em WordPress com PHP nativo para reduzir dependências de page builders. Experiência em projetos para o Brasil e Portugal, com foco em performance, arquitetura limpa e UX.
 
 ---
 
@@ -42,4 +42,4 @@ Atuar como desenvolvedor **Full-Stack Web**, criando aplicações completas que 
 
 ---
 
-⭐ Confira meus repositórios e projetos abaixo!
+⭐ Confira meus repositórios e projetos abaixo.
