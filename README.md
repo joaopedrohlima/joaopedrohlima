@@ -1,8 +1,5 @@
 # Hi,
-
 **Full-Stack Developer** with experience building web applications, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, as well as UI/UX design in Figma, WordPress, and native PHP.
-
----
 
 ## About me
 
