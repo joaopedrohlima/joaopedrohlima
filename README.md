@@ -1,16 +1,16 @@
-# 👋 Olá, bem-vindo ao meu Github!
+# Hi,
 
-💻 Desenvolvedor **Web Full-Stack** focado em criar aplicações modernas, performáticas e escaláveis.
-
----
-
-## 🚀 Sobre mim
-
-Desenvolvedor Full-Stack com experiência na criação de aplicações web, landing pages, sites institucionais e e-commerces. Atua com TypeScript, React, Next.js, Astro e Tailwind CSS, além de temas personalizados em WordPress com PHP nativo para reduzir dependências de page builders. Experiência em projetos para o Brasil e Portugal, com foco em performance, arquitetura limpa e UX.
+**Full-Stack Developer** with experience building web applications, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, as well as UI/UX design in Figma, WordPress, and native PHP.
 
 ---
 
-## 💻 Tech Stack
+## About me
+
+Full-Stack Developer experienced in building web applications, landing pages, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, and build custom WordPress themes using native PHP to reduce reliance on page builders. I have experience delivering projects for clients in Brazil and Portugal, focusing on performance, clean architecture, and UX.
+
+---
+
+## Tech Stack
 
 ### Front-end
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -36,19 +36,13 @@ Desenvolvedor Full-Stack com experiência na criação de aplicações web, land
 
 ---
 
-## 📫 Contato
+## Contact
 
-- 💼 Portfólio: [joaopedrohlima.netlify.app](https://joaopedrohlima.netlify.app/)
-- 📄 CV PDF: [Portfólio João Pedro Lima - Desenvolvedor Full-stack.pdf](https://drive.google.com/file/d/1f6cQN1jwPa2DeJctZvewg58GWKtHzWyL/view)
-- 📧 Email: [jp.hobuss@gmail.com](jp.hobuss@gmail.com)
-- 💬 LinkedIn: [/joaopedrohlima](https://www.linkedin.com/in/joaopedrohlima/)
-
----
-
-## ⚡ Objetivo
-
-Atuar como desenvolvedor **Full-Stack Web**, criando aplicações completas que entreguem valor real para usuários e negócios.
+- Portfolio: [joaopedrohlima.netlify.app](https://joaopedrohlima.netlify.app/)
+- Resume (PDF): [João Pedro Hobuss Lima - Full-Stack Developer Resume.pdf](https://drive.google.com/file/d/1g1XzetkTxKC4hYfuvskOsWg42k5pMvVB/view?usp=sharing)
+- Email: [jp.hobuss@gmail.com](jp.hobuss@gmail.com)
+- LinkedIn: [/joaopedrohlima](https://www.linkedin.com/in/joaopedrohlima/)
 
 ---
 
-⭐ Confira meus repositórios e projetos abaixo.
+Check out my repositories and projects below:
