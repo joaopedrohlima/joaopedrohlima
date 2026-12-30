@@ -1,11 +1,10 @@
-# Hi,
-**Full-Stack Developer** with experience building web applications, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, as well as UI/UX design in Figma, WordPress, and native PHP.
+# Hello,
+
+I'm a **Full-Stack Developer** with experience building web applications, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, as well as UI/UX design in Figma, WordPress, and native PHP.
 
 ## About me
 
 Full-Stack Developer experienced in building web applications, landing pages, business websites, and e-commerce stores. I work with TypeScript, React, Next.js, Astro, and Tailwind CSS, and build custom WordPress themes using native PHP to reduce reliance on page builders. I have experience delivering projects for clients in Brazil and Portugal, focusing on performance, clean architecture, and UX.
-
----
 
 ## Tech Stack
 
@@ -31,15 +30,11 @@ Full-Stack Developer experienced in building web applications, landing pages, bu
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
-
 ## Contact
 
 - Portfolio: [joaopedrohlima.netlify.app](https://joaopedrohlima.netlify.app/)
 - Resume (PDF): [João Pedro Hobuss Lima - Full-Stack Developer Resume.pdf](https://drive.google.com/file/d/1g1XzetkTxKC4hYfuvskOsWg42k5pMvVB/view?usp=sharing)
 - Email: [jp.hobuss@gmail.com](jp.hobuss@gmail.com)
-- LinkedIn: [/joaopedrohlima](https://www.linkedin.com/in/joaopedrohlima/)
-
----
+- LinkedIn: [linkedin.com/in/joaopedrohlima](https://www.linkedin.com/in/joaopedrohlima/)
 
 Check out my repositories and projects below:
